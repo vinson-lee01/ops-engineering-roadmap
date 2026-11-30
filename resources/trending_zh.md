@@ -1,5 +1,5 @@
 # 🇨🇳 Trending Repos
-> Updated: 2026-11-29 14:47 (Beijing Time)
+> Updated: 2026-11-30 15:30 (Beijing Time)
 > 🆕 New today: **0** | 📦 Total tracked: **162** | 🔥 Hot: **37**
 
 ---
@@ -14,7 +14,7 @@
 | [netdata/netdata](https://github.com/netdata/netdata) | 8.2w | 6.7k | Advanced | Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastr |
 | [binhnguyennus/awesome-scalability](https://github.com/binhnguyennus/awesome-scalability) | 7.6w | 7.2k | Advanced | 精选资源合集 |
 | [nektos/act](https://github.com/nektos/act) | 7.3w | 2.1k | Advanced | Run your GitHub Actions locally 🚀 |
-| [go-gitea/gitea](https://github.com/go-gitea/gitea) | 5.9w | 7.4k | Advanced | Git with a cup of tea! Painless self-hosted all-in-one software development serv |
+| [go-gitea/gitea](https://github.com/go-gitea/gitea) | 5.9w | 7.5k | Advanced | Git with a cup of tea! Painless self-hosted all-in-one software development serv |
 
 
 ## 🆕 Newly Discovered
@@ -36,5 +36,5 @@
 
 ---
 
-*Updated: 2026-11-29 14:47 (Beijing Time)*  
+*Updated: 2026-11-30 15:30 (Beijing Time)*  
 *Maintained by [vinson-lee](https://github.com/vinson-lee01)*
