@@ -168,7 +168,10 @@
     "rishavnandi/ansible_homelab": "2026-11-08T05:30:25.405770+00:00",
     "goauthentik/authentik": "2026-11-18T06:51:45.676831+00:00",
     "gogs/gogs": "2026-11-19T06:52:54.834555+00:00",
-    "getnora-io/nora": "2026-11-20T06:42:20.398579+00:00"
+    "getnora-io/nora": "2026-11-20T06:42:20.398579+00:00",
+    "Tracer-Cloud/opensre": "2026-12-01T15:23:56.469285+00:00",
+    "inno-devops-labs/DevOps-Intro": "2026-12-01T15:24:10.533911+00:00",
+    "GoogleCloudPlatform/sre-plugin": "2026-12-01T15:24:13.469282+00:00"
   },
   "star_history": {
     "trimstray/the-book-of-secret-knowledge": 229279,
@@ -339,7 +342,10 @@
     "rishavnandi/ansible_homelab": 400,
     "goauthentik/authentik": 26374,
     "gogs/gogs": 47948,
-    "getnora-io/nora": 403
+    "getnora-io/nora": 403,
+    "Tracer-Cloud/opensre": 17213,
+    "inno-devops-labs/DevOps-Intro": 198,
+    "GoogleCloudPlatform/sre-plugin": 150
   },
-  "updated": "2026-11-30T07:30:21.742692+00:00"
+  "updated": "2026-12-01T15:24:13.470450+00:00"
 }
