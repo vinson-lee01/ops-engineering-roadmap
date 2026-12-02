@@ -1,5 +1,5 @@
 # 🇨🇳 Trending Repos
-> Updated: 2026-12-01 23:23 (Beijing Time)
+> Updated: 2026-12-03 05:01 (Beijing Time)
 > 🆕 New today: **0** | 📦 Total tracked: **162** | 🔥 Hot: **37**
 
 ---
@@ -36,5 +36,5 @@
 
 ---
 
-*Updated: 2026-12-01 23:23 (Beijing Time)*  
+*Updated: 2026-12-03 05:01 (Beijing Time)*  
 *Maintained by [vinson-lee](https://github.com/vinson-lee01)*

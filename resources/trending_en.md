@@ -1,6 +1,6 @@
 # 🌍 Trending Repos
-> Updated: 2026-12-01 23:24 (Beijing Time)
-> 🆕 New today: **3** | 📦 Total tracked: **172** | 🔥 Hot: **54**
+> Updated: 2026-12-03 05:02 (Beijing Time)
+> 🆕 New today: **0** | 📦 Total tracked: **172** | 🔥 Hot: **54**
 
 ---
 
@@ -9,7 +9,7 @@
 |------|---------|----------|-------|------|
 | [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | 26.3w | 1.5w | Basic | A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, |
 | [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) | 14.5w | 1.6w | Advanced | A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo |
-| [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | 12.9w | 4.5w | Advanced | Container orchestration |
+| [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | 13.0w | 4.5w | Advanced | Container orchestration |
 | [bregman-arie/devops-exercises](https://github.com/bregman-arie/devops-exercises) | 8.7w | 2.1w | Advanced | Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes,  |
 | [grafana/grafana](https://github.com/grafana/grafana) | 7.8w | 1.5w | Advanced | Core monitoring component |
 | [netdata/netdata](https://github.com/netdata/netdata) | 8.2w | 6.7k | Advanced | Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastr |
@@ -18,24 +18,7 @@
 
 
 ## 🆕 Newly Discovered
-| Repo | ⭐ Stars | 🍴 Forks | Level | Why recommended |
-|------|---------|----------|-------|----------|
-| [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) | 1.7w | 2.4k | Advanced | The open-source agent for CI/CD reliability. |
-| [inno-devops-labs/DevOps-Intro](https://github.com/inno-devops-labs/DevOps-Intro) | 198 | 195 | Basic | 🚀 DevOps intro elective — 10 hands-on labs + 2 bonus building QuickNotes end-to- |
-| [GoogleCloudPlatform/sre-plugin](https://github.com/GoogleCloudPlatform/sre-plugin) | 150 | 13 | Intermediate | SRE Extension to provide Site Reliability Engineering tools for CLI harness inve |
-
----
-
-## 📂 By Category
-
-### CI/CD (1 new)
-- **[inno-devops-labs/DevOps-Intro](https://github.com/inno-devops-labs/DevOps-Intro)** ⭐198 — 🚀 DevOps intro elective — 10 hands-on labs + 2 bonus building QuickNotes end-to-end: Git internals, 
-
-### DevOps (1 new)
-- **[Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre)** ⭐1.7w — The open-source agent for CI/CD reliability.
-
-### SRE (1 new)
-- **[GoogleCloudPlatform/sre-plugin](https://github.com/GoogleCloudPlatform/sre-plugin)** ⭐150 — SRE Extension to provide Site Reliability Engineering tools for CLI harness investigations (agy, Gem
+> No new repos today. Check back tomorrow!
 
 ---
 
@@ -53,5 +36,5 @@
 
 ---
 
-*Updated: 2026-12-01 23:24 (Beijing Time)*  
+*Updated: 2026-12-03 05:02 (Beijing Time)*  
 *Maintained by [vinson-lee](https://github.com/vinson-lee01)*

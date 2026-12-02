@@ -1,6 +1,6 @@
 # 📊 Resources Index
 
-> 🕐 Updated: 2026-12-01 23:24 (Beijing Time)
+> 🕐 Updated: 2026-12-03 05:02 (Beijing Time)
 
 ---
 
@@ -15,8 +15,8 @@
 ## 🌍 International (EN)
 
 - 📄 [Full list](./trending_en.md)
-- 🆕 New today: **3**
-- 🔥 Top pick: [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) ⭐1.7w
+- 🆕 New today: **0**
+- 🔥 Top pick: (none today)
 
 ---
 
@@ -32,5 +32,5 @@
 
 ---
 
-*Updated: 2026-12-01 23:24 (Beijing Time)*  
+*Updated: 2026-12-03 05:02 (Beijing Time)*  
 *Maintained by [vinson-lee](https://github.com/vinson-lee01)*
