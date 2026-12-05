@@ -1,5 +1,5 @@
 # 🌍 Trending Repos
-> Updated: 2026-12-04 21:52 (Beijing Time)
+> Updated: 2026-12-05 15:02 (Beijing Time)
 > 🆕 New today: **0** | 📦 Total tracked: **172** | 🔥 Hot: **54**
 
 ---
@@ -13,7 +13,7 @@
 | [bregman-arie/devops-exercises](https://github.com/bregman-arie/devops-exercises) | 8.7w | 2.1w | Advanced | Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes,  |
 | [grafana/grafana](https://github.com/grafana/grafana) | 7.8w | 1.5w | Advanced | Core monitoring component |
 | [netdata/netdata](https://github.com/netdata/netdata) | 8.2w | 6.8k | Advanced | Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastr |
-| [binhnguyennus/awesome-scalability](https://github.com/binhnguyennus/awesome-scalability) | 7.6w | 7.2k | Advanced | Curated resource list |
+| [binhnguyennus/awesome-scalability](https://github.com/binhnguyennus/awesome-scalability) | 7.6w | 7.3k | Advanced | Curated resource list |
 | [nektos/act](https://github.com/nektos/act) | 7.3w | 2.1k | Advanced | Run your GitHub Actions locally 🚀 |
 
 
@@ -36,5 +36,5 @@
 
 ---
 
-*Updated: 2026-12-04 21:52 (Beijing Time)*  
+*Updated: 2026-12-05 15:02 (Beijing Time)*  
 *Maintained by [vinson-lee](https://github.com/vinson-lee01)*
