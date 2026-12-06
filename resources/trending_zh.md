@@ -1,6 +1,6 @@
 # 🇨🇳 Trending Repos
-> Updated: 2026-12-05 15:01 (Beijing Time)
-> 🆕 New today: **0** | 📦 Total tracked: **162** | 🔥 Hot: **37**
+> Updated: 2026-12-06 14:52 (Beijing Time)
+> 🆕 New today: **1** | 📦 Total tracked: **163** | 🔥 Hot: **37**
 
 ---
 
@@ -18,7 +18,16 @@
 
 
 ## 🆕 Newly Discovered
-> No new repos today. Check back tomorrow!
+| Repo | ⭐ Stars | 🍴 Forks | Level | 推荐理由 |
+|------|---------|----------|-------|----------|
+| [huangzw9527/evk-sre-lab](https://github.com/huangzw9527/evk-sre-lab) | 57 | 0 | Intermediate | EVK 日志平台 SRE 作品：交互式运维控制台、跨区 Kafka 采集、三轮百万条 Vector 回放与容量验证。 |
+
+---
+
+## 📂 By Category
+
+### SRE 中文 (1 new)
+- **[huangzw9527/evk-sre-lab](https://github.com/huangzw9527/evk-sre-lab)** ⭐57 — EVK 日志平台 SRE 作品：交互式运维控制台、跨区 Kafka 采集、三轮百万条 Vector 回放与容量验证。
 
 ---
 
@@ -36,5 +45,5 @@
 
 ---
 
-*Updated: 2026-12-05 15:01 (Beijing Time)*  
+*Updated: 2026-12-06 14:52 (Beijing Time)*  
 *Maintained by [vinson-lee](https://github.com/vinson-lee01)*

@@ -1,14 +1,14 @@
 # 📊 Resources Index
 
-> 🕐 Updated: 2026-12-05 15:02 (Beijing Time)
+> 🕐 Updated: 2026-12-06 14:52 (Beijing Time)
 
 ---
 
 ## 🇨🇳 Chinese Community (CN)
 
 - 📄 [Full list](./trending_zh.md)
-- 🆕 New today: **0**
-- 🔥 Top pick: (none today)
+- 🆕 New today: **1**
+- 🔥 Top pick: [huangzw9527/evk-sre-lab](https://github.com/huangzw9527/evk-sre-lab) ⭐57
 
 ---
 
@@ -32,5 +32,5 @@
 
 ---
 
-*Updated: 2026-12-05 15:02 (Beijing Time)*  
+*Updated: 2026-12-06 14:52 (Beijing Time)*  
 *Maintained by [vinson-lee](https://github.com/vinson-lee01)*
