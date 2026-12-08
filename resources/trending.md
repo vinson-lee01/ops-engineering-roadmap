@@ -1,6 +1,6 @@
 # 📊 Resources Index
 
-> 🕐 Updated: 2026-12-07 15:25 (Beijing Time)
+> 🕐 Updated: 2026-12-08 18:33 (Beijing Time)
 
 ---
 
@@ -15,8 +15,8 @@
 ## 🌍 International (EN)
 
 - 📄 [Full list](./trending_en.md)
-- 🆕 New today: **0**
-- 🔥 Top pick: (none today)
+- 🆕 New today: **1**
+- 🔥 Top pick: [arxdeus/xcross](https://github.com/arxdeus/xcross) ⭐197
 
 ---
 
@@ -32,5 +32,5 @@
 
 ---
 
-*Updated: 2026-12-07 15:25 (Beijing Time)*  
+*Updated: 2026-12-08 18:33 (Beijing Time)*  
 *Maintained by [vinson-lee](https://github.com/vinson-lee01)*

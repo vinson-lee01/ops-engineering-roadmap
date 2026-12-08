@@ -1,6 +1,6 @@
 # 🌍 Trending Repos
-> Updated: 2026-12-07 15:25 (Beijing Time)
-> 🆕 New today: **0** | 📦 Total tracked: **172** | 🔥 Hot: **55**
+> Updated: 2026-12-08 18:33 (Beijing Time)
+> 🆕 New today: **1** | 📦 Total tracked: **173** | 🔥 Hot: **55**
 
 ---
 
@@ -18,7 +18,16 @@
 
 
 ## 🆕 Newly Discovered
-> No new repos today. Check back tomorrow!
+| Repo | ⭐ Stars | 🍴 Forks | Level | Why recommended |
+|------|---------|----------|-------|----------|
+| [arxdeus/xcross](https://github.com/arxdeus/xcross) | 197 | 27 | Intermediate | Build, sign and run Flutter & Compose Multiplatform iOS apps on a real iPhone fr |
+
+---
+
+## 📂 By Category
+
+### CI/CD (1 new)
+- **[arxdeus/xcross](https://github.com/arxdeus/xcross)** ⭐197 — Build, sign and run Flutter & Compose Multiplatform iOS apps on a real iPhone from Windows or Linux.
 
 ---
 
@@ -36,5 +45,5 @@
 
 ---
 
-*Updated: 2026-12-07 15:25 (Beijing Time)*  
+*Updated: 2026-12-08 18:33 (Beijing Time)*  
 *Maintained by [vinson-lee](https://github.com/vinson-lee01)*

@@ -171,7 +171,8 @@
     "getnora-io/nora": "2026-11-20T06:42:20.398579+00:00",
     "Tracer-Cloud/opensre": "2026-12-01T15:23:56.469285+00:00",
     "inno-devops-labs/DevOps-Intro": "2026-12-01T15:24:10.533911+00:00",
-    "GoogleCloudPlatform/sre-plugin": "2026-12-01T15:24:13.469282+00:00"
+    "GoogleCloudPlatform/sre-plugin": "2026-12-01T15:24:13.469282+00:00",
+    "arxdeus/xcross": "2026-12-08T10:33:36.305688+00:00"
   },
   "star_history": {
     "trimstray/the-book-of-secret-knowledge": 229279,
@@ -345,7 +346,8 @@
     "getnora-io/nora": 403,
     "Tracer-Cloud/opensre": 17213,
     "inno-devops-labs/DevOps-Intro": 198,
-    "GoogleCloudPlatform/sre-plugin": 150
+    "GoogleCloudPlatform/sre-plugin": 150,
+    "arxdeus/xcross": 197
   },
-  "updated": "2026-12-07T07:25:17.296356+00:00"
+  "updated": "2026-12-08T10:33:39.157298+00:00"
 }
