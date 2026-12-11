@@ -1,5 +1,5 @@
 # 🌍 Trending Repos
-> Updated: 2026-12-10 21:58 (Beijing Time)
+> Updated: 2026-12-11 22:32 (Beijing Time)
 > 🆕 New today: **0** | 📦 Total tracked: **173** | 🔥 Hot: **55**
 
 ---
@@ -14,7 +14,7 @@
 | [grafana/grafana](https://github.com/grafana/grafana) | 7.9w | 1.5w | Advanced | Core monitoring component |
 | [netdata/netdata](https://github.com/netdata/netdata) | 8.2w | 6.8k | Advanced | Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastr |
 | [binhnguyennus/awesome-scalability](https://github.com/binhnguyennus/awesome-scalability) | 7.6w | 7.3k | Advanced | Curated resource list |
-| [prometheus/prometheus](https://github.com/prometheus/prometheus) | 6.8w | 1.1w | Advanced | Core monitoring component |
+| [prometheus/prometheus](https://github.com/prometheus/prometheus) | 6.9w | 1.1w | Advanced | Core monitoring component |
 
 
 ## 🆕 Newly Discovered
@@ -36,5 +36,5 @@
 
 ---
 
-*Updated: 2026-12-10 21:58 (Beijing Time)*  
+*Updated: 2026-12-11 22:32 (Beijing Time)*  
 *Maintained by [vinson-lee](https://github.com/vinson-lee01)*
