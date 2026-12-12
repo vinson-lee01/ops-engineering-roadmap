@@ -1,6 +1,6 @@
 # 🌍 Trending Repos
-> Updated: 2026-12-11 22:32 (Beijing Time)
-> 🆕 New today: **0** | 📦 Total tracked: **173** | 🔥 Hot: **55**
+> Updated: 2026-12-12 22:22 (Beijing Time)
+> 🆕 New today: **1** | 📦 Total tracked: **174** | 🔥 Hot: **55**
 
 ---
 
@@ -14,11 +14,20 @@
 | [grafana/grafana](https://github.com/grafana/grafana) | 7.9w | 1.5w | Advanced | Core monitoring component |
 | [netdata/netdata](https://github.com/netdata/netdata) | 8.2w | 6.8k | Advanced | Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastr |
 | [binhnguyennus/awesome-scalability](https://github.com/binhnguyennus/awesome-scalability) | 7.6w | 7.3k | Advanced | Curated resource list |
-| [prometheus/prometheus](https://github.com/prometheus/prometheus) | 6.9w | 1.1w | Advanced | Core monitoring component |
+| [prometheus/prometheus](https://github.com/prometheus/prometheus) | 6.8w | 1.1w | Advanced | Core monitoring component |
 
 
 ## 🆕 Newly Discovered
-> No new repos today. Check back tomorrow!
+| Repo | ⭐ Stars | 🍴 Forks | Level | Why recommended |
+|------|---------|----------|-------|----------|
+| [vinson-lee01/ops-engineering-roadmap](https://github.com/vinson-lee01/ops-engineering-roadmap) | 402 | 9 | Basic | 🔧 DevOps/SRE 工程师从零基础到架构师完整学习路线图 | Linux · Docker · K8s · CI/CD · Prometheus · 云原 |
+
+---
+
+## 📂 By Category
+
+### IaC (1 new)
+- **[vinson-lee01/ops-engineering-roadmap](https://github.com/vinson-lee01/ops-engineering-roadmap)** ⭐402 — 🔧 DevOps/SRE 工程师从零基础到架构师完整学习路线图 | Linux · Docker · K8s · CI/CD · Prometheus · 云原生 | CN+EN Bilingual 
 
 ---
 
@@ -36,5 +45,5 @@
 
 ---
 
-*Updated: 2026-12-11 22:32 (Beijing Time)*  
+*Updated: 2026-12-12 22:22 (Beijing Time)*  
 *Maintained by [vinson-lee](https://github.com/vinson-lee01)*

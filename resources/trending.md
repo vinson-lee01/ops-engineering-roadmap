@@ -1,22 +1,22 @@
 # 📊 Resources Index
 
-> 🕐 Updated: 2026-12-11 22:32 (Beijing Time)
+> 🕐 Updated: 2026-12-12 22:22 (Beijing Time)
 
 ---
 
 ## 🇨🇳 Chinese Community (CN)
 
 - 📄 [Full list](./trending_zh.md)
-- 🆕 New today: **0**
-- 🔥 Top pick: (none today)
+- 🆕 New today: **1**
+- 🔥 Top pick: [vinson-lee01/ops-engineering-roadmap](https://github.com/vinson-lee01/ops-engineering-roadmap) ⭐402
 
 ---
 
 ## 🌍 International (EN)
 
 - 📄 [Full list](./trending_en.md)
-- 🆕 New today: **0**
-- 🔥 Top pick: (none today)
+- 🆕 New today: **1**
+- 🔥 Top pick: [vinson-lee01/ops-engineering-roadmap](https://github.com/vinson-lee01/ops-engineering-roadmap) ⭐402
 
 ---
 
@@ -32,5 +32,5 @@
 
 ---
 
-*Updated: 2026-12-11 22:32 (Beijing Time)*  
+*Updated: 2026-12-12 22:22 (Beijing Time)*  
 *Maintained by [vinson-lee](https://github.com/vinson-lee01)*

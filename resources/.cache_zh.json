@@ -162,7 +162,8 @@
     "Tracer-Cloud/opensre": "2026-11-03T06:06:00.043923+00:00",
     "rishavnandi/ansible_homelab": "2026-11-08T05:30:11.553060+00:00",
     "getnora-io/nora": "2026-11-20T06:42:05.781903+00:00",
-    "huangzw9527/evk-sre-lab": "2026-12-06T06:52:39.221059+00:00"
+    "huangzw9527/evk-sre-lab": "2026-12-06T06:52:39.221059+00:00",
+    "vinson-lee01/ops-engineering-roadmap": "2026-12-12T14:22:14.509758+00:00"
   },
   "star_history": {
     "trimstray/the-book-of-secret-knowledge": 229279,
@@ -327,7 +328,8 @@
     "Tracer-Cloud/opensre": 12672,
     "rishavnandi/ansible_homelab": 400,
     "getnora-io/nora": 403,
-    "huangzw9527/evk-sre-lab": 57
+    "huangzw9527/evk-sre-lab": 57,
+    "vinson-lee01/ops-engineering-roadmap": 402
   },
-  "updated": "2026-12-11T14:32:34.691362+00:00"
+  "updated": "2026-12-12T14:22:17.023446+00:00"
 }

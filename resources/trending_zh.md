@@ -1,6 +1,6 @@
 # 🇨🇳 Trending Repos
-> Updated: 2026-12-11 22:32 (Beijing Time)
-> 🆕 New today: **0** | 📦 Total tracked: **163** | 🔥 Hot: **38**
+> Updated: 2026-12-12 22:22 (Beijing Time)
+> 🆕 New today: **1** | 📦 Total tracked: **164** | 🔥 Hot: **38**
 
 ---
 
@@ -18,7 +18,16 @@
 
 
 ## 🆕 Newly Discovered
-> No new repos today. Check back tomorrow!
+| Repo | ⭐ Stars | 🍴 Forks | Level | 推荐理由 |
+|------|---------|----------|-------|----------|
+| [vinson-lee01/ops-engineering-roadmap](https://github.com/vinson-lee01/ops-engineering-roadmap) | 402 | 9 | Basic | 🔧 DevOps/SRE 工程师从零基础到架构师完整学习路线图 | Linux · Docker · K8s · CI/CD · Prometheus · 云原 |
+
+---
+
+## 📂 By Category
+
+### IaC 中文 (1 new)
+- **[vinson-lee01/ops-engineering-roadmap](https://github.com/vinson-lee01/ops-engineering-roadmap)** ⭐402 — 🔧 DevOps/SRE 工程师从零基础到架构师完整学习路线图 | Linux · Docker · K8s · CI/CD · Prometheus · 云原生 | CN+EN Bilingual 
 
 ---
 
@@ -36,5 +45,5 @@
 
 ---
 
-*Updated: 2026-12-11 22:32 (Beijing Time)*  
+*Updated: 2026-12-12 22:22 (Beijing Time)*  
 *Maintained by [vinson-lee](https://github.com/vinson-lee01)*
