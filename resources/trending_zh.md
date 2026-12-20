@@ -1,6 +1,6 @@
 # 🇨🇳 Trending Repos
-> Updated: 2026-12-19 12:40 (Beijing Time)
-> 🆕 New today: **1** | 📦 Total tracked: **165** | 🔥 Hot: **38**
+> Updated: 2026-12-20 12:29 (Beijing Time)
+> 🆕 New today: **0** | 📦 Total tracked: **165** | 🔥 Hot: **38**
 
 ---
 
@@ -18,16 +18,7 @@
 
 
 ## 🆕 Newly Discovered
-| Repo | ⭐ Stars | 🍴 Forks | Level | 推荐理由 |
-|------|---------|----------|-------|----------|
-| [Agents365-ai/drawio-skill](https://github.com/Agents365-ai/drawio-skill) | 1.1w | 778 | Advanced | Agent skill that turns natural language, code, Terraform/K8s, Docker Compose, CI |
-
----
-
-## 📂 By Category
-
-### Docker K8s 中文 (1 new)
-- **[Agents365-ai/drawio-skill](https://github.com/Agents365-ai/drawio-skill)** ⭐1.1w — Agent skill that turns natural language, code, Terraform/K8s, Docker Compose, CI pipelines, SQL, Ope
+> No new repos today. Check back tomorrow!
 
 ---
 
@@ -45,5 +36,5 @@
 
 ---
 
-*Updated: 2026-12-19 12:40 (Beijing Time)*  
+*Updated: 2026-12-20 12:29 (Beijing Time)*  
 *Maintained by [vinson-lee](https://github.com/vinson-lee01)*

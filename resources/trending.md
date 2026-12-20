@@ -1,14 +1,14 @@
 # 📊 Resources Index
 
-> 🕐 Updated: 2026-12-19 12:40 (Beijing Time)
+> 🕐 Updated: 2026-12-20 12:29 (Beijing Time)
 
 ---
 
 ## 🇨🇳 Chinese Community (CN)
 
 - 📄 [Full list](./trending_zh.md)
-- 🆕 New today: **1**
-- 🔥 Top pick: [Agents365-ai/drawio-skill](https://github.com/Agents365-ai/drawio-skill) ⭐1.1w
+- 🆕 New today: **0**
+- 🔥 Top pick: (none today)
 
 ---
 
@@ -32,5 +32,5 @@
 
 ---
 
-*Updated: 2026-12-19 12:40 (Beijing Time)*  
+*Updated: 2026-12-20 12:29 (Beijing Time)*  
 *Maintained by [vinson-lee](https://github.com/vinson-lee01)*
