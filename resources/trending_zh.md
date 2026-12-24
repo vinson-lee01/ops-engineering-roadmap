@@ -1,5 +1,5 @@
 # 🇨🇳 Trending Repos
-> Updated: 2026-12-23 13:34 (Beijing Time)
+> Updated: 2026-12-24 13:38 (Beijing Time)
 > 🆕 New today: **0** | 📦 Total tracked: **165** | 🔥 Hot: **38**
 
 ---
@@ -13,7 +13,7 @@
 | [grafana/grafana](https://github.com/grafana/grafana) | 7.9w | 1.5w | Advanced | 生产监控核心组件 |
 | [netdata/netdata](https://github.com/netdata/netdata) | 8.2w | 6.8k | Advanced | Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastr |
 | [binhnguyennus/awesome-scalability](https://github.com/binhnguyennus/awesome-scalability) | 7.7w | 7.2k | Advanced | 精选资源合集 |
-| [nektos/act](https://github.com/nektos/act) | 7.3w | 2.1k | Advanced | Run your GitHub Actions locally 🚀 |
+| [nektos/act](https://github.com/nektos/act) | 7.3w | 2.2k | Advanced | Run your GitHub Actions locally 🚀 |
 | [go-gitea/gitea](https://github.com/go-gitea/gitea) | 6.0w | 7.6k | Advanced | Git with a cup of tea! Painless self-hosted all-in-one software development serv |
 
 
@@ -36,5 +36,5 @@
 
 ---
 
-*Updated: 2026-12-23 13:34 (Beijing Time)*  
+*Updated: 2026-12-24 13:38 (Beijing Time)*  
 *Maintained by [vinson-lee](https://github.com/vinson-lee01)*
