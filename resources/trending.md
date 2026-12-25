@@ -1,6 +1,6 @@
 # 📊 Resources Index
 
-> 🕐 Updated: 2026-12-24 13:38 (Beijing Time)
+> 🕐 Updated: 2026-12-25 13:27 (Beijing Time)
 
 ---
 
@@ -15,8 +15,8 @@
 ## 🌍 International (EN)
 
 - 📄 [Full list](./trending_en.md)
-- 🆕 New today: **0**
-- 🔥 Top pick: (none today)
+- 🆕 New today: **1**
+- 🔥 Top pick: [CloudWithVarJosh/GitHub-Actions-Basics-To-Production](https://github.com/CloudWithVarJosh/GitHub-Actions-Basics-To-Production) ⭐187
 
 ---
 
@@ -32,5 +32,5 @@
 
 ---
 
-*Updated: 2026-12-24 13:38 (Beijing Time)*  
+*Updated: 2026-12-25 13:27 (Beijing Time)*  
 *Maintained by [vinson-lee](https://github.com/vinson-lee01)*

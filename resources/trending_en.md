@@ -1,13 +1,13 @@
 # 🌍 Trending Repos
-> Updated: 2026-12-24 13:38 (Beijing Time)
-> 🆕 New today: **0** | 📦 Total tracked: **174** | 🔥 Hot: **55**
+> Updated: 2026-12-25 13:27 (Beijing Time)
+> 🆕 New today: **1** | 📦 Total tracked: **175** | 🔥 Hot: **55**
 
 ---
 
 ## 🔥 Hot Picks (200k+ quality score)
 | Repo | ⭐ Stars | 🍴 Forks | Level | Note |
 |------|---------|----------|-------|------|
-| [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | 26.8w | 1.5w | Basic | A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, |
+| [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | 26.9w | 1.5w | Basic | A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, |
 | [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) | 14.6w | 1.6w | Advanced | A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo |
 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | 12.8w | 4.5w | Advanced | Container orchestration |
 | [bregman-arie/devops-exercises](https://github.com/bregman-arie/devops-exercises) | 8.7w | 2.1w | Advanced | Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes,  |
@@ -18,7 +18,16 @@
 
 
 ## 🆕 Newly Discovered
-> No new repos today. Check back tomorrow!
+| Repo | ⭐ Stars | 🍴 Forks | Level | Why recommended |
+|------|---------|----------|-------|----------|
+| [CloudWithVarJosh/GitHub-Actions-Basics-To-Production](https://github.com/CloudWithVarJosh/GitHub-Actions-Basics-To-Production) | 187 | 156 | Basic | CI/CD pipeline tool |
+
+---
+
+## 📂 By Category
+
+### CI/CD (1 new)
+- **[CloudWithVarJosh/GitHub-Actions-Basics-To-Production](https://github.com/CloudWithVarJosh/GitHub-Actions-Basics-To-Production)** ⭐187 — GitHub-Actions-Basics-To-Production is a beginner-friendly repository for learning modern CI/CD and 
 
 ---
 
@@ -36,5 +45,5 @@
 
 ---
 
-*Updated: 2026-12-24 13:38 (Beijing Time)*  
+*Updated: 2026-12-25 13:27 (Beijing Time)*  
 *Maintained by [vinson-lee](https://github.com/vinson-lee01)*
