@@ -1,14 +1,14 @@
 # 📊 Resources Index
 
-> 🕐 Updated: 2026-12-27 13:10 (Beijing Time)
+> 🕐 Updated: 2026-12-28 13:41 (Beijing Time)
 
 ---
 
 ## 🇨🇳 Chinese Community (CN)
 
 - 📄 [Full list](./trending_zh.md)
-- 🆕 New today: **1**
-- 🔥 Top pick: [ASCIT31/Dark-Moon](https://github.com/ASCIT31/Dark-Moon) ⭐1.6k
+- 🆕 New today: **0**
+- 🔥 Top pick: (none today)
 
 ---
 
@@ -32,5 +32,5 @@
 
 ---
 
-*Updated: 2026-12-27 13:10 (Beijing Time)*  
+*Updated: 2026-12-28 13:41 (Beijing Time)*  
 *Maintained by [vinson-lee](https://github.com/vinson-lee01)*

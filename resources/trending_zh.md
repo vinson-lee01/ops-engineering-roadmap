@@ -1,6 +1,6 @@
 # 🇨🇳 Trending Repos
-> Updated: 2026-12-27 13:09 (Beijing Time)
-> 🆕 New today: **1** | 📦 Total tracked: **166** | 🔥 Hot: **38**
+> Updated: 2026-12-28 13:41 (Beijing Time)
+> 🆕 New today: **0** | 📦 Total tracked: **166** | 🔥 Hot: **38**
 
 ---
 
@@ -18,16 +18,7 @@
 
 
 ## 🆕 Newly Discovered
-| Repo | ⭐ Stars | 🍴 Forks | Level | 推荐理由 |
-|------|---------|----------|-------|----------|
-| [ASCIT31/Dark-Moon](https://github.com/ASCIT31/Dark-Moon) | 1.6k | 349 | Intermediate | Open-source autonomous AI penetration testing: 50 specialist agents for web, API |
-
----
-
-## 📂 By Category
-
-### CI/CD 中文 (1 new)
-- **[ASCIT31/Dark-Moon](https://github.com/ASCIT31/Dark-Moon)** ⭐1.6k — Open-source autonomous AI penetration testing: 50 specialist agents for web, API, cloud, Active Dire
+> No new repos today. Check back tomorrow!
 
 ---
 
@@ -45,5 +36,5 @@
 
 ---
 
-*Updated: 2026-12-27 13:09 (Beijing Time)*  
+*Updated: 2026-12-28 13:41 (Beijing Time)*  
 *Maintained by [vinson-lee](https://github.com/vinson-lee01)*
