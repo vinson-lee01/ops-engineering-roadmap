@@ -1,6 +1,6 @@
 # 🌍 Trending Repos
-> Updated: 2026-12-30 13:46 (Beijing Time)
-> 🆕 New today: **0** | 📦 Total tracked: **175** | 🔥 Hot: **55**
+> Updated: 2026-12-31 13:48 (Beijing Time)
+> 🆕 New today: **0** | 📦 Total tracked: **175** | 🔥 Hot: **54**
 
 ---
 
@@ -25,8 +25,8 @@
 ## 📊 This Week's Stats
 
 **Language distribution (top 50):**
-- `Go`: 24 repos
-- `Other`: 8 repos
+- `Go`: 25 repos
+- `Other`: 7 repos
 - `Python`: 5 repos
 - `Java`: 4 repos
 - `TypeScript`: 3 repos
@@ -36,5 +36,5 @@
 
 ---
 
-*Updated: 2026-12-30 13:46 (Beijing Time)*  
+*Updated: 2026-12-31 13:48 (Beijing Time)*  
 *Maintained by [vinson-lee](https://github.com/vinson-lee01)*
