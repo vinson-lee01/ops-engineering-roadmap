@@ -1,5 +1,5 @@
 # 🌍 Trending Repos
-> Updated: 2026-12-31 13:48 (Beijing Time)
+> Updated: 2027-01-01 14:09 (Beijing Time)
 > 🆕 New today: **0** | 📦 Total tracked: **175** | 🔥 Hot: **54**
 
 ---
@@ -7,7 +7,7 @@
 ## 🔥 Hot Picks (200k+ quality score)
 | Repo | ⭐ Stars | 🍴 Forks | Level | Note |
 |------|---------|----------|-------|------|
-| [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | 27.0w | 1.5w | Basic | A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, |
+| [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | 27.1w | 1.5w | Basic | A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, |
 | [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) | 14.7w | 1.6w | Advanced | A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo |
 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | 12.8w | 4.5w | Advanced | Container orchestration |
 | [bregman-arie/devops-exercises](https://github.com/bregman-arie/devops-exercises) | 8.7w | 2.1w | Advanced | Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes,  |
@@ -36,5 +36,5 @@
 
 ---
 
-*Updated: 2026-12-31 13:48 (Beijing Time)*  
+*Updated: 2027-01-01 14:09 (Beijing Time)*  
 *Maintained by [vinson-lee](https://github.com/vinson-lee01)*
